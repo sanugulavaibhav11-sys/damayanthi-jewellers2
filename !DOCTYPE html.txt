@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Damayanthi Jewellers — Luxury Collection | Armur</title>
+  <style>
+    :root {
+      --bg: #0f0c09;
+      --surface: #18130e;
+      --card: #1f1913;
+      --ink: #f7f1e5;
+      --muted: #b9aa94;
+      --gold: #d8af5a;
+      --gold-bright: #f0cf85;
+      --border: rgba(216, 175, 90, 0.24);
+      --wa: #1f8a53;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    header {
+      background:
+        radial-gradient(circle at top, rgba(216, 175, 90, 0.22), transparent 55%),
+        linear-gradient(180deg, #1b140d 0%, #0f0c09 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 4rem 1.25rem 3.25rem;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      border: 1px solid var(--border);
+      color: var(--gold-bright);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-family: system-ui, sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 3.35rem);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--gold-bright);
+    }
+    header p {
+      max-width: 580px;
+      margin: 0.85rem auto 1.75rem;
+      color: var(--muted);
+      font-family: system-ui, sans-serif;
+    }
+    .actions { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 0.8rem 1.35rem;
+      border-radius: 0.45rem;
+      font-family: system-ui, sans-serif;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 0;
+      cursor: pointer;
+    }
+    .btn-primary { background: linear-gradient(135deg, var(--gold-bright), var(--gold)); color: #16110b; }
+    .btn-wa { background: var(--wa); color: #fff; }
+    .btn-secondary { border: 1px solid var(--border); color: var(--ink); background: rgba(255,255,255,0.03); }
+
+    main { max-width: 1020px; margin: 2rem auto 3.5rem; padding: 0 1.25rem; display: grid; gap: 1.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1rem; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.15rem; }
+    .gallery figure {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      overflow: hidden;
+    }
+    .gallery img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery figcaption {
+      padding: 0.85rem 1rem;
+      font-family: system-ui, sans-serif;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1.35rem;
+    }
+    .card h2, .section-title {
+      font-size: 1.15rem;
+      margin-bottom: 0.65rem;
+      color: var(--gold-bright);
+      letter-spacing: 0.03em;
+    }
+    .muted { color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.94rem; }
+    a { color: var(--gold-bright); }
+    ul { list-style: none; display: grid; gap: 0.4rem; }
+
+    form { display: grid; gap: 0.9rem; font-family: system-ui, sans-serif; }
+    .form-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.9rem; }
+    label { display: grid; gap: 0.35rem; font-size: 0.88rem; color: var(--gold-bright); }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.72rem 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: 0.45rem;
+      font: inherit;
+      background: var(--surface);
+      color: var(--ink);
+    }
+    textarea { min-height: 105px; resize: vertical; }
+    .form-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: center; }
+    .status { font-size: 0.9rem; color: #6ee7a8; font-weight: 600; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-family: system-ui, sans-serif;
+      font-size: 0.85rem;
+      padding: 1.75rem 1rem 2.75rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">Heritage &amp; Fine Jewelry · Armur</div>
+    <h1>Damayanthi Jewellers</h1>
+    <p>Heirloom gold, bridal sets, and fine craftsmanship on Old Busstand Road, near Panth Road, Armur, Nizamabad.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="tel:+919490209591">Call 9490209591</a>
+      <a class="btn btn-wa" href="https://wa.me/919490209591?text=Hello%20Damayanthi%20Jewellers%2C%20I%20would%20like%20to%20inquire%20about%20your%20jewelry%20collection." target="_blank" rel="noopener">WhatsApp Inquiry</a>
+      <a class="btn btn-secondary" href="https://www.google.com/maps/place/Damayanthi+Jewellers/@18.7918521,78.281316,17z/data=!4m14!1m7!3m6!1s0x3bcdc133b47fb433:0x3f68c977c0c59a24!2sDamayanthi+Jewellers!8m2!3d18.7918603!4d78.2838793!16s%2Fg%2F11v09pkysh!3m5!1s0x3bcdc133b47fb433:0x3f68c977c0c59a24!8m2!3d18.7918603!4d78.2838793!16s%2Fg%2F11v09pkysh?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Directions</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 class="section-title">Signature Showcase</h2>
+      <div class="gallery">
+        <figure>
+          <img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRCsIWGSXoHDaHaRkBnfrwiDJaDSa7iiq8DvicUVGy38SxMTXX6qX4Pb7gzramun9xYD_mj34VaGKHFCME" alt="High-end gold showroom display with bangles and necklaces on busts" />
+          <figcaption>Showroom Gold &amp; Bangle Gallery</figcaption>
+        </figure>
+        <figure>
+          <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSrdTBXCA02LeynNUNARYNgDsHc1bj-HM_DZq9vAAcrqVUG7_ESZKMIVl4TVv5X46YYowP5XwJjaTnFpVY" alt="Traditional Indian bridal gold necklace set with gemstones" />
+          <figcaption>Royal Bridal &amp; Gemstone Sets</figcaption>
+        </figure>
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQeB1hr-sO7114vQ1GaVUK73dkagfxHtPcB301ja0TlgKhtIP7cGbx29fb10KUcTi1JgVXKnkWG_iDJb84" alt="Diamond and gold rings displayed in a luxury showcase" />
+          <figcaption>Fine Rings &amp; Occasion Pieces</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Visit Us</h2>
+        <p class="muted">Sno 1-1, Old Busstand Road, near Panth Road, Armur, Nizamabad, Telangana 503224</p>
+        <p class="muted" style="margin-top:0.5rem;">Plus Code: <strong>Q7RM+PH Armur, Telangana</strong></p>
+      </div>
+      <div class="card">
+        <h2>Hours &amp; Contact</h2>
+        <p class="muted">Status: Currently closed (opens 9:00 AM Thu per listing)</p>
+        <p class="muted" style="margin-top:0.5rem;">Phone / WhatsApp: <a href="tel:+919490209591">9490209591</a></p>
+      </div>
+      <div class="card">
+        <h2>Nearby Landmarks</h2>
+        <ul class="muted">
+          <li>Rupali Shopping Mall Armoor</li>
+          <li>Rangoli Fashion</li>
+          <li>Vennela Boutique</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <h2 class="section-title">Private Inquiry</h2>
+      <p class="muted" style="margin-bottom:0.9rem;">Send your request directly to <strong>9490209591</strong> on WhatsApp.</p>
+      <form id="inquiryForm">
+        <div class="form-row">
+          <label>
+            Your Name
+            <input type="text" id="name" name="name" required placeholder="Enter your name" />
+          </label>
+          <label>
+            Phone Number
+            <input type="tel" id="phone" name="phone" required placeholder="10-digit mobile number" />
+          </label>
+        </div>
+        <label>
+          Collection
+          <select id="category" name="category">
+            <option value="Bridal & Gemstone Sets">Bridal &amp; Gemstone Sets</option>
+            <option value="Showroom Gold & Bangles">Showroom Gold &amp; Bangles</option>
+            <option value="Fine Rings & Occasion Pieces">Fine Rings &amp; Occasion Pieces</option>
+            <option value="Custom Order">Custom Order</option>
+          </select>
+        </label>
+        <label>
+          Message
+          <textarea id="message" name="message" required placeholder="Share preferred design, weight, or visit time..."></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-wa">Send via WhatsApp</button>
+          <span class="status" id="formStatus" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>Damayanthi Jewellers · Armur, Nizamabad, Telangana 503224 · 9490209591</footer>
+
+  <script>
+    const form = document.getElementById("inquiryForm");
+    const statusEl = document.getElementById("formStatus");
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const category = document.getElementById("category").value;
+      const message = document.getElementById("message").value.trim();
+
+      const text = [
+        "Hello Damayanthi Jewellers,",
+        `Name: ${name}`,
+        `Phone: ${phone}`,
+        `Collection: ${category}`,
+        `Message: ${message}`
+      ].join("\n");
+
+      const waUrl = `https://wa.me/919490209591?text=${encodeURIComponent(text)}`;
+      statusEl.textContent = "Opening WhatsApp with your inquiry...";
+      window.open(waUrl, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
